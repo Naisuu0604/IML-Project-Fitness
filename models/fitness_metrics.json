@@ -97,7 +97,7 @@
           296
         ]
       ],
-      "model_path": "/Users/patelanshul/Documents/Codex/2026-10-31/1-title-abstract-title-specific-and/models/fitness_knn.joblib",
+      "model_path": "/Users/patelanshul/Documents/Codex/IML-NN/1-title-abstract-title-specific-and/models/fitness_knn.joblib",
       "classification_report": "                  precision    recall  f1-score   support\n\n  bicycle_crunch       0.98      0.94      0.96       181\n          crunch       0.84      0.99      0.91       359\n    jumping_jack       0.99      1.00      0.99       361\n           lunge       0.99      0.99      0.99       358\nmountain_climber       0.99      0.98      0.98       288\n           squat       1.00      0.83      0.91       357\n\n        accuracy                           0.96      1904\n       macro avg       0.96      0.96      0.96      1904\n    weighted avg       0.96      0.96      0.96      1904\n"
     },
     "tree": {
@@ -155,7 +155,7 @@
           262
         ]
       ],
-      "model_path": "/Users/patelanshul/Documents/Codex/2026-10-31/1-title-abstract-title-specific-and/models/fitness_tree.joblib",
+      "model_path": "/Users/patelanshul/Documents/Codex/IML-NN/1-title-abstract-title-specific-and/models/fitness_tree.joblib",
       "classification_report": "                  precision    recall  f1-score   support\n\n  bicycle_crunch       0.95      0.98      0.96       181\n          crunch       0.82      1.00      0.90       359\n    jumping_jack       0.99      1.00      0.99       361\n           lunge       1.00      0.99      1.00       358\nmountain_climber       0.93      0.95      0.94       288\n           squat       0.99      0.73      0.84       357\n\n        accuracy                           0.94      1904\n       macro avg       0.95      0.94      0.94      1904\n    weighted avg       0.95      0.94      0.94      1904\n"
     }
   }
