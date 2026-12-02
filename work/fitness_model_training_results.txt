@@ -1,0 +1,40 @@
+=== KNN ===
+Accuracy: 0.9559
+Macro Precision: 0.9635
+Macro Recall: 0.9550
+Macro F1: 0.9568
+                  precision    recall  f1-score   support
+
+  bicycle_crunch       0.98      0.94      0.96       181
+          crunch       0.84      0.99      0.91       359
+    jumping_jack       0.99      1.00      0.99       361
+           lunge       0.99      0.99      0.99       358
+mountain_climber       0.99      0.98      0.98       288
+           squat       1.00      0.83      0.91       357
+
+        accuracy                           0.96      1904
+       macro avg       0.96      0.96      0.96      1904
+    weighted avg       0.96      0.96      0.96      1904
+
+=== TREE ===
+Accuracy: 0.9386
+Macro Precision: 0.9453
+Macro Recall: 0.9421
+Macro F1: 0.9391
+                  precision    recall  f1-score   support
+
+  bicycle_crunch       0.95      0.98      0.96       181
+          crunch       0.82      1.00      0.90       359
+    jumping_jack       0.99      1.00      0.99       361
+           lunge       1.00      0.99      1.00       358
+mountain_climber       0.93      0.95      0.94       288
+           squat       0.99      0.73      0.84       357
+
+        accuracy                           0.94      1904
+       macro avg       0.95      0.94      0.94      1904
+    weighted avg       0.95      0.94      0.94      1904
+
+Exercise repetitions: 7428 | Participants: 23 | Activities: 6
+Train participants (17): [1, 3, 4, 6, 7, 8, 10, 11, 12, 15, 16, 18, 19, 20, 21, 22, 26]
+Held-out test participants (6): [2, 13, 14, 17, 24, 25]
+Training reps: 5524 | Test reps: 1904
